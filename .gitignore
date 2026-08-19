@@ -1,0 +1,50 @@
+﻿# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Production
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Test and coverage output
+coverage/
+playwright-report/
+test-results/
+
+# Local/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+Temp/
+
+# Generated screenshots and metrics
+*.png
+accessibility-metrics.json
+mobile-metrics.json
+page-metrics.json
+page-snapshot-desktop.yml
+
+# Local MCP / tooling state
+.playwright-mcp/
+
+# Reports generated during development
+Reports/
