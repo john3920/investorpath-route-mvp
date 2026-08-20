@@ -34,6 +34,7 @@ const STEPS = [
 export default function HowItWorks() {
   return (
     <SectionWrapper
+      id="how-it-works"
       title="Как это работает"
       subtitle="Всего 4 шага — от поиска идеи до взвешенного решения"
       className="bg-bg-secondary"

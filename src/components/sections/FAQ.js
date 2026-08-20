@@ -33,6 +33,7 @@ export default function FAQ() {
 
   return (
     <SectionWrapper
+      id="faq"
       title="Часто задаваемые вопросы"
       subtitle="Всё, что вы хотели узнать об InvestorPath AI"
     >
